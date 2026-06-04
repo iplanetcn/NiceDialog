@@ -84,8 +84,6 @@ public abstract class BaseNiceDialog extends DialogFragment {
 
     /**
      * 屏幕旋转等导致DialogFragment销毁后重建时保存数据
-     *
-     * @param outState
      */
     @Override
     public void onSaveInstanceState(Bundle outState) {
